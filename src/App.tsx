@@ -11,6 +11,8 @@ import Casos from "./pages/Casos";
 import Blog from "./pages/Blog";
 import Contato from "./pages/Contato";
 import NotFound from "./pages/NotFound";
+import SolucoesEmpresas from "./pages/SolucoesEmpresas";
+import SolucoesCondominios from "./pages/SolucoesCondominios";
 
 const queryClient = new QueryClient();
 
@@ -24,6 +26,8 @@ const App = () => (
           <Route element={<Layout />}>
             <Route path="/" element={<Index />} />
             <Route path="/solucoes" element={<Solucoes />} />
+            <Route path="/solucoes/empresas" element={<SolucoesEmpresas />} />
+            <Route path="/solucoes/condominios" element={<SolucoesCondominios />} />
             <Route path="/diferencial" element={<Diferencial />} />
             <Route path="/casos" element={<Casos />} />
             <Route path="/blog" element={<Blog />} />
