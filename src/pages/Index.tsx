@@ -2,6 +2,9 @@ import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import Segmentation from "@/components/home/Segmentation";
 import Partners from "@/components/home/Partners";
+import Differentiators from "@/components/home/Differentiators";
+import Testimonial from "@/components/home/Testimonial";
+import FinalCTA from "@/components/home/FinalCTA";
 
 const Index = () => {
   return (
@@ -41,8 +44,14 @@ const Index = () => {
       {/* Section 3: Partners */}
       <Partners />
 
-      {/* Placeholder for other sections */}
-      <div className="h-96"></div>
+      {/* Section 4: Differentiators */}
+      <Differentiators />
+
+      {/* Section 5: Testimonial */}
+      <Testimonial />
+
+      {/* Section 6: Final CTA */}
+      <FinalCTA />
     </>
   );
 };
