@@ -1,5 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
+import Segmentation from "@/components/home/Segmentation";
+import Partners from "@/components/home/Partners";
 
 const Index = () => {
   return (
@@ -32,6 +34,12 @@ const Index = () => {
           </div>
         </div>
       </section>
+
+      {/* Section 2: Segmentation */}
+      <Segmentation />
+
+      {/* Section 3: Partners */}
+      <Partners />
 
       {/* Placeholder for other sections */}
       <div className="h-96"></div>

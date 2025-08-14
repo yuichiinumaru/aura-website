@@ -1,7 +1,7 @@
 import { Link, NavLink } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
-import { Menu, Leaf } from "lucide-react";
+import { Menu } from "lucide-react";
 
 const navItems = [
   { label: "Home", href: "/" },
@@ -15,9 +15,8 @@ const Header = () => {
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-16 items-center">
-        <Link to="/" className="mr-6 flex items-center space-x-2">
-          <Leaf className="h-6 w-6 text-primary" />
-          <span className="font-bold text-lg font-sans">Aura Facilities</span>
+        <Link to="/" className="mr-6 flex items-center">
+          <img src="/logo.png" alt="Aura Facilities Logo" className="h-8" />
         </Link>
         <nav className="hidden md:flex items-center space-x-6 text-sm font-medium">
           {navItems.map((item) => (
@@ -49,9 +48,8 @@ const Header = () => {
               </SheetTrigger>
               <SheetContent side="right">
                 <nav className="grid gap-6 text-lg font-medium mt-6">
-                  <Link to="/" className="flex items-center space-x-2 mb-4">
-                     <Leaf className="h-6 w-6 text-primary" />
-                     <span className="font-bold text-lg font-sans">Aura Facilities</span>
+                  <Link to="/" className="flex items-center mb-4">
+                     <img src="/logo.png" alt="Aura Facilities Logo" className="h-8" />
                   </Link>
                   {navItems.map((item) => (
                     <NavLink

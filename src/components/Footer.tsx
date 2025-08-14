@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Leaf, Instagram, Linkedin } from "lucide-react";
+import { Instagram, Linkedin } from "lucide-react";
 
 const Footer = () => {
   return (
@@ -7,9 +7,8 @@ const Footer = () => {
       <div className="container mx-auto py-12 px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           <div className="space-y-4">
-            <Link to="/" className="flex items-center space-x-2">
-              <Leaf className="h-8 w-8" />
-              <span className="font-bold text-xl font-sans">Aura Facilities</span>
+            <Link to="/" className="flex items-center">
+              <img src="/logo.png" alt="Aura Facilities Logo" className="h-10" />
             </Link>
             <p className="text-sm text-secondary-foreground/80">
               Transformando espaços em ecossistemas de bem-estar e produtividade.
