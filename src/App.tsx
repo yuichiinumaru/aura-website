@@ -14,6 +14,8 @@ import NotFound from "./pages/NotFound";
 import SolucoesEmpresas from "./pages/SolucoesEmpresas";
 import SolucoesCondominios from "./pages/SolucoesCondominios";
 import PoliticaPrivacidade from "./pages/PoliticaPrivacidade";
+import CasoDetalhe from "./pages/CasoDetalhe";
+import BlogDetalhe from "./pages/BlogDetalhe";
 
 const queryClient = new QueryClient();
 
@@ -31,7 +33,9 @@ const App = () => (
             <Route path="/solucoes/condominios" element={<SolucoesCondominios />} />
             <Route path="/diferencial" element={<Diferencial />} />
             <Route path="/casos" element={<Casos />} />
+            <Route path="/casos/:slug" element={<CasoDetalhe />} />
             <Route path="/blog" element={<Blog />} />
+            <Route path="/blog/:slug" element={<BlogDetalhe />} />
             <Route path="/contato" element={<Contato />} />
             <Route path="/politica-de-privacidade" element={<PoliticaPrivacidade />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
