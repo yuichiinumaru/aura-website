@@ -31,7 +31,7 @@ const Index = () => {
             <Button asChild size="lg">
               <Link to="/solucoes#empresas">Para Minha Empresa</Link>
             </Button>
-            <Button asChild variant="outline" size="lg" className="border-white text-white hover:bg-white hover:text-primary">
+            <Button asChild variant="secondary" size="lg">
               <Link to="/solucoes#condominios">Para Meu Condomínio</Link>
             </Button>
           </div>

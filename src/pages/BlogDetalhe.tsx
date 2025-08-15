@@ -9,7 +9,7 @@ const blogPostsData: { [key: string]: any } = {
   "5-sinais-qualidade-ar-ruim": {
     title: "5 Sinais de que a Qualidade do Ar no seu Escritório está Prejudicando sua Equipe",
     category: "Bem-estar",
-    imageUrl: "https://images.unsplash.com/photo-1542626991-a2f578a34dba?q=80&w=2070&auto=format&fit=crop",
+    imageUrl: "https://images.unsplash.com/photo-1521737852567-6949f3f9f2b5?q=80&w=2070&auto=format=fit=crop",
     author: "Equipe Aura",
     date: "15 de Julho, 2024",
     content: `
