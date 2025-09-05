@@ -1,10 +1,12 @@
 import { Outlet } from "react-router-dom";
 import Header from "./Header";
 import Footer from "./Footer";
+import ScrollToAnchor from "./ScrollToAnchor";
 
 const Layout = () => {
   return (
     <div className="flex flex-col min-h-screen bg-background">
+      <ScrollToAnchor />
       <Header />
       <main className="flex-grow">
         <Outlet />
